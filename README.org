@@ -4,7 +4,7 @@ Common Lisp I/O library
 
 |---------+-----------------------------------------------|
 | source  | git:https://github.com/sionescu/iolib.git     |
-| commit  | c939f25                                       |
+| commit  | 926e172                                       |
 | systems | iolib iolib.asdf iolib.conf iolib.common-lisp |
 |---------+-----------------------------------------------|
   
