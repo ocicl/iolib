@@ -1,0 +1,26 @@
+From 4dd14af8d6e012a71e2b8d9f824fd1f6e01d35b7 Mon Sep 17 00:00:00 2001
+From: Anthony Green <green@moxielogic.com>
+Date: Wed, 23 Dec 2026 08:31:56 -0500
+Subject: [PATCH] Add support for Evergreen Common Lisp (EGCL)
+
+---
+ src/new-cl/pkgdcl.lisp | 3 ++-
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+diff --git a/src/new-cl/pkgdcl.lisp b/src/new-cl/pkgdcl.lisp
+index 7251001..9367a95 100644
+--- a/src/new-cl/pkgdcl.lisp
++++ b/src/new-cl/pkgdcl.lisp
+@@ -12,7 +12,8 @@
+               #+(or ccl openmcl) :ccl
+               #+lispworks        :stream
+               #+sbcl             :sb-gray
+-              #-(or abcl allegro cmu scl clisp ecl ccl openmcl lispworks sbcl)
++              #+egcl             :egcl-gray-streams
++              #-(or abcl allegro cmu scl clisp ecl ccl openmcl lispworks sbcl egcl)
+               (cl:error "Your CL implementation isn't supported."))
+              (#2=gray-streams-symbols
+               '(#:fundamental-stream #:fundamental-input-stream
+-- 
+2.56.1
+
