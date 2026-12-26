@@ -9,7 +9,7 @@ https://github.com/sionescu/iolib/pull/88 is merged.
 
 |---------+-----------------------------------------------|
 | source  | git:https://github.com/sionescu/iolib.git     |
-| commit  | 926e172                                       |
+| commit  | c7011ef                                       |
 | systems | iolib iolib.asdf iolib.conf iolib.common-lisp |
 |---------+-----------------------------------------------|
   
